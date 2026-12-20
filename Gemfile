@@ -50,7 +50,7 @@ gem "mini_magick"
 gem "image_processing"
 gem 'activeadmin-searchable_select'
 gem 'active_admin_datetimepicker'
-gem 'pagy'
+gem 'pagy', "~> 7.0.11"
 gem "recaptcha"
 
 group :development, :test do

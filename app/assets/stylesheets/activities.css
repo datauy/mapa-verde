@@ -44,6 +44,9 @@
 .toastui-calendar-weekday-event {
   /*width: min-content;*/
 }
+.toastui-calendar-popup-overlay {
+  position: fixed !important;
+}
 .toastui-calendar-template-popupDetailDate,
 .toastui-calendar-detail-container .toastui-calendar-section-detail {
   font-weight: initial;

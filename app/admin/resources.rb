@@ -5,7 +5,7 @@ ActiveAdmin.register Resource do
   #
   # Uncomment all parameters which should be permitted for assignment
   #
-  permit_params :title, :description, :link, :summary, :weight, subject_ids:[]
+  permit_params :title, :description, :link, :summary, :weight, :fcom, :rtype, subject_ids:[]
   #
   # or
   #
@@ -17,6 +17,8 @@ ActiveAdmin.register Resource do
   form do |f|
     f.inputs do
       f.input :title
+      f.input :fcom
+      f.input :rtype
       f.input :summary, as: :ckeditor
       f.input :description, as: :ckeditor
       f.input :subjects
@@ -32,6 +34,8 @@ ActiveAdmin.register Resource do
     selectable_column
     id_column
     column :title
+    column :fcom
+    column :rtype
     column :summary
     column :description
     column :subjects

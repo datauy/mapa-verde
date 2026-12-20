@@ -9,3 +9,12 @@
   <%== pagy_nav(@pagy, class: "btn-pager" ) if @pagy.pages > 1 %>
   <p class="text-center mt-8 text-gray-500"><%== pagy_info @pagy %></p>
 <% end %> 
+
+<%= turbo_stream.update("resources-fcom-list") do %>
+    <%= render @resourcesFcom %>
+<% end %>
+<!-- update the pagination turbo_frame with the current pagination offset -->
+<%= turbo_stream.update "pagination-fcom" do %>
+  <%== pagy_nav(@pagyFcom, class: "btn-pager" ) if @pagyFcom.pages > 1 %>
+  <p class="text-center mt-8 text-gray-500"><%== pagy_info @pagyFcom %></p>
+<% end %> 

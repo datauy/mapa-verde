@@ -5,7 +5,7 @@ ActiveAdmin.register Activity do
   #
   # Uncomment all parameters which should be permitted for assignment
   #
-  permit_params :title, :description, :image, :address, :starts, :ends, :state_id, :location_id, :info_link, :other_responsibles, :enabled, subject_ids: [], operation_ids: [], organization_ids: []
+  permit_params :title, :subject_id, :description, :image, :address, :starts, :ends, :state_id, :location_id, :info_link, :other_responsibles, :enabled, subject_ids: [], operation_ids: [], organization_ids: []
   #
   # or
   #
@@ -18,6 +18,7 @@ ActiveAdmin.register Activity do
   form :html => { :multipart => true } do |f|
     f.inputs do
       f.input :title
+      f.input :subject
       f.input :description
       f.input :image, as: :file
       if f.object.image.attached?

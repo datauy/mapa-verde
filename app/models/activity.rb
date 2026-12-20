@@ -4,6 +4,9 @@ class Activity < ApplicationRecord
     def set_slug
         self.slug = title.to_s.parameterize
     end
+
+    belongs_to :subject
+    
     has_one_attached :image
 
     has_many :activity_organizations, dependent: :delete_all

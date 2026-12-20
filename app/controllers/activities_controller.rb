@@ -55,6 +55,11 @@ class ActivitiesController < ApplicationController
   end
   def calendar
     @activities = Activity.includes(:organizations).where(enabled: true)
+    @sel = []
+    if params[:tema].present?
+      @sel = params[:tema].split(',')
+      @activities = @activities.where(subject_id: @sel)
+    end
     @organizations = {}
     @activities.each do |a|
       @organizations[a.id] = a.organizations.pluck(:name) + [a.other_responsibles]

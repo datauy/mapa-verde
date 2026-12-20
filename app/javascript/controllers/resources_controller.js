@@ -6,22 +6,28 @@ export default class extends Controller {
   }
   search(event) {
     if ( event !== null ) {
-      //Handle filters
       let value = event.currentTarget.dataset.value;
-      if ( window.active_filters.includes(value) ) {
-        window.active_filters.splice(window.active_filters.indexOf(value), 1);
-        event.currentTarget.classList.remove('active');
+      let filters = window.active_filters;
+      if ( event.currentTarget.dataset.category == "rtypes" ) {
+        filters = window.active_filters_rtype;
+      }
+      //Handle filters
+      if ( filters.includes(value) ) {
+        filters.splice(window.active_filters.indexOf(value), 1);
+        event.currentTarget.childNodes[0].classList.remove('active');
       }
       else {
-        window.active_filters.push(value);
-        event.currentTarget.classList.add('active');
+        filters.push(value);
+        event.currentTarget.childNodes[0].classList.add('active');
       }
     }
-    console.log("ACTIVE FILTERS", window.active_filters);
     // Create URL
     let url = new URL(window.location.protocol+"//"+window.location.hostname+(window.location.port.length !== 0 ? ":"+window.location.port : '')+"/recursos");
     Object.keys(window.active_filters).forEach( cat => {
         url.searchParams.append('subjects', window.active_filters.join(','));
+    });
+    Object.keys(window.active_filters_rtype).forEach( cat => {
+        url.searchParams.append('types', window.active_filters_rtype.join(','));
     });
     fetch(url.href, {
       method: "GET",

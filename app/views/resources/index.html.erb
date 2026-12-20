@@ -7,12 +7,20 @@
   </p>
   <script>
     window.active_filters = <%= @active_filters %>;
+    window.active_filters_rtype = <%= @active_filters_rtype %>;
   </script>
   <ul id="subject" class="resources_subjects select-options">
       <%= search_icon_options(@subjects, 'subjects', 'resources') %>
   </ul>
+  <ul id="rtype" class="resources_rtypes select-options">
+      <%= search_icon_options(Resource.rtypes.map {|z| {value: z[1], name: z[0]}}, 'rtypes', 'resources') %>
+  </ul>
   <div id="resources">
-      <%= turbo_frame_tag "resources-list", src: resources_url(format: :turbo_stream)%>
-      <%= turbo_frame_tag "pagination" %>
+    <h2>Recursos de sociedad civil</h2>
+    <%= turbo_frame_tag "resources-list", src: resources_url(format: :turbo_stream)%>
+    <%= turbo_frame_tag "pagination" %>
+    <h2>Recursos de Facultad de Comunicación</h2>
+    <%= turbo_frame_tag "resources-fcom-list", src: resources_url(format: :turbo_stream)%>
+    <%= turbo_frame_tag "pagination-fcom" %>
   </div>
 </div>

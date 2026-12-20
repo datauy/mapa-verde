@@ -60,6 +60,9 @@ h5 {
   line-height: 22px;
   margin: 10px 0;
 }
+a {
+  color: #000;
+}
 #main-content {
   max-width: 1200px;
   padding: 50px 120px;
@@ -224,6 +227,21 @@ img {
     width: 20px;
   }
 }
+.icon-button-tag {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  text-decoration: none;
+  padding: 5px 10px;
+  border: 1px solid #cbcbcb;
+  border-radius: 5px;
+  &.active {
+    background: #d2d1df;
+  }
+  img {
+    width: 20px;
+  }
+}
 .title-section {
   margin-bottom: 50px;
   .title {
@@ -316,13 +334,57 @@ img {
   font-size: 14px;
 }
 
+#resources-list,
+#resources-fcom-list,
+#acts_list {
+  display: grid;
+  justify-content: space-between;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 20px;
+  grid-template-columns: repeat(3, 1fr);
+
+  .activity-item {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    /*border: 1px solid #DEDEDE;*/
+    min-height: 150px;
+    width: 100%;
+    height: 100%;
+    h3 {
+      font-family: "Work Sans";
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 24px; 
+    }
+    img {
+      width: 300px;
+      height: auto;
+    }
+  }
+  a {
+    text-decoration: none;
+  }
+}
+@media (max-width: 782px) {
+  #filters .filters-bottom {
+    display: grid;
+  }
+  #resources-list,
+  #resources-fcom-list,
+  #acts_list {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
 #resources .active .icon-tag span::after {
   content: '\2713';
   display: inline-block;
   color: green;
   padding: 0 0 0 6px;
 }
-.resources_subjects {
+.resources_subjects,
+.resources_rtypes {
   display: inline-flex;
   flex-wrap: wrap;
   width: 100%;
@@ -338,11 +400,20 @@ img {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  button {
-    border: none;
-    background: none;
-    font-size: 24px;
-    cursor: pointer;
+  .calendar-controls {
+    display: flex;
+    gap: 20px;
+    button {
+      border: none;
+      background: none;
+      font-size: 24px;
+      cursor: pointer;
+      &.main-button {
+        font-size: 12px;
+        font-weight: 600;
+        background: #0F57FB;
+      }
+    }
   }
 }
 #calendar {

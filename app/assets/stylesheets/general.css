@@ -242,6 +242,14 @@ img {
     width: 20px;
   }
 }
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 20px;
+  justify-items: center;
+  align-items: normal;
+  width: 100%;
+}
 .title-section {
   margin-bottom: 50px;
   .title {
@@ -317,6 +325,7 @@ img {
   align-items: center;
   padding: 0px;
   gap: 20px;
+  height: 100%;
 }
 
 .right {
@@ -374,7 +383,11 @@ img {
   #resources-list,
   #resources-fcom-list,
   #acts_list {
-    grid-template-columns: repeat(1, 1fr);
+    grid-template-columns: 1fr;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+    justify-items: baseline;
   }
 }
 #resources .active .icon-tag span::after {

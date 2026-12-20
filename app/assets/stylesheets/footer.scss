@@ -5,8 +5,10 @@ footer {
   box-sizing: border-box;
   width: 100%;
   gap: 20px;
-  background: #00786C;
+  background: #00aa47;
   margin-top: 20px;
+  display: flex;
+  flex-direction: column;
   h2 {
     font-family: 'Inter';
     font-style: normal;
@@ -115,21 +117,21 @@ footer {
     padding: 0px;
     gap: 20px;
     flex: 1 1 0;
-    .logos-frame {
-      img {
-        width: 140px;
-        &.data-logo {
-          width: 120px;
-        }
-        &.fff-logo {
-          width: 130px;
-        }
-        &.um-logo {
-          width: 200px;
-        }
-        &.use-logo {
-          width: 110px;
-        }
+  }
+  .logos-frame {
+    img {
+      width: 140px;
+      &.data-logo {
+        width: 120px;
+      }
+      &.fff-logo {
+        width: 130px;
+      }
+      &.um-logo {
+        width: 200px;
+      }
+      &.use-logo {
+        width: 110px;
       }
     }
   }

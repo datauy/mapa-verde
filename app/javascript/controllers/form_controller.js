@@ -166,13 +166,14 @@ export default class extends Controller {
   }
   //
   contact_type() {
+    /*
     console.log("CONTACT TYPE", this.stateIdTarget.value);
     if ( this.stateIdTarget.value == 1 ) {
       document.getElementById('oid').style.display = 'block'
     }
     else if ( this.stateIdTarget.value == 2 ) {
       document.getElementById('actid').style.display = 'block'
-    }
+    }*/
   }
   //
   remove_error(event) {

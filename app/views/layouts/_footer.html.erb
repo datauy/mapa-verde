@@ -24,103 +24,100 @@
           <i class="fa-solid fa-envelope"></i>
         </a>
       </div>
+      <div id="open-data" class="group">
+        <div id="open-title" class="toggle-data" onclick="this.parentNode.classList.toggle('active');">
+            <h2>Datos abiertos y software libre </h2>
+            <%= image_tag("arrow-down.png", alt:"Imagen cambiar") %>
+        </div>
+        <div class="toggle-content">
+          <p>
+              Los datos utilizados en esta aplicación se encuentran disponibles para su reutilización como
+              datos
+              abiertos y el código del software es libre bajo licencia GPLv3.
+          </p>
+          <a href="https://catalogodatos.gub.uy/organization/data" class="support-button toggle-content" target="_blank">
+              Datos abiertos en Catálogo Nacional
+              <i class="fa-solid fa-database"></i>
+          </a>
+          <a href="https://github.com/datauy/mapa-verde" class="support-button toggle-content" target="_blank">
+              Código de la aplicación en GitHub
+              <i class="fa-brands fa-github"></i>
+          </a>
+        </div>
+      </div>
+      <div id="ask-frame">
+          <a href="http://soporte.data.org.uy/es/customer/create-ticket/" class="btn btn-transparent" target="_blank">
+              <%= image_tag("support.png", alt:"Imagen cambiar") %>
+              ¿Problemas, dudas?
+          </a>
+      </div>
+      <a class="support-button" href='mailto:soporte@data.org.uy' >Escribí a Soporte</a>
     </div>
     <div class="module">
-        <div class="group column">
-            <h2>Sobre el proyecto</h2>
-            <div id="info-group">
-                <p>
-                la plataforma de información y comunicación sobre la acción ambiental en Uruguay <b>“Mapa Verde”</b> es el resultado de un proceso de trabajo colaborativo de investigación y desarrollo, acompañado por instancias de formación en comunicación ambiental y espacios de vinculación entre jóvenes. 
-                </p>
-                <a href="/sobre-el-proyecto" id="more-info">Más información ></a>
-                <div class="inline">
-                    <a class="social-link"  href="https://www.instagram.com/mapaverdeuy" target="_blank">
-                      <i class="fa-brands fa-instagram"></i>
-                    </a>
-                    <a class="social-link" href="https://www.facebook.com/mapaverdeuy" target="_blank">
-                      <i class="fa-brands fa-facebook"></i>
-                    </a>
-                    <a class="social-link" href="https://uy.linkedin.com/company/mapaverdeuy" target="_blank">
-                      <i class="fa-brands fa-linkedin"></i>
-                    </a>
-                </div>
-            </div>
-            <h2>Accesibilidad</h2>
-            <div id="info-group">
-                <p>
-                Este sitio web ha sido creado con estándares de accesibilidad web. Si encuentras algún problema de accesibilidad al utilizar la plataforma, o si tienes sugerencias sobre cómo podemos mejorar la accesibilidad, <a href="/contacto?subject=access">contáctanos</a>. 
-                </p>
+      <div class="group column">
+        <h2>Sobre el proyecto</h2>
+        <div id="info-group">
+            <p>
+            la plataforma de información y comunicación sobre la acción ambiental en Uruguay <b>“Mapa Verde”</b> es el resultado de un proceso de trabajo colaborativo de investigación y desarrollo, acompañado por instancias de formación en comunicación ambiental y espacios de vinculación entre jóvenes. 
+            </p>
+            <a href="/sobre-el-proyecto" id="more-info">Más información ></a>
+            <div class="inline">
+                <a class="social-link"  href="https://www.instagram.com/mapaverdeuy" target="_blank">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a class="social-link" href="https://www.facebook.com/mapaverdeuy" target="_blank">
+                  <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a class="social-link" href="https://uy.linkedin.com/company/mapaverdeuy" target="_blank">
+                  <i class="fa-brands fa-linkedin"></i>
+                </a>
             </div>
         </div>
-        <div id="open-data" class="group">
-            <div id="open-title" class="toggle-data" onclick="this.parentNode.classList.toggle('active');">
-                <h2>Datos abiertos y software libre </h2>
-                <%= image_tag("arrow-down.png", alt:"Imagen cambiar") %>
-            </div>
-            <div class="toggle-content">
-              <p>
-                  Los datos utilizados en esta aplicación se encuentran disponibles para su reutilización como
-                  datos
-                  abiertos y el código del software es libre bajo licencia GPLv3.
-              </p>
-              <a href="https://catalogodatos.gub.uy/organization/data" class="support-button toggle-content" target="_blank">
-                  Datos abiertos en Catálogo Nacional
-                  <i class="fa-solid fa-database"></i>
-              </a>
-              <a href="https://github.com/datauy/mapa-verde" class="support-button toggle-content" target="_blank">
-                  Código de la aplicación en GitHub
-                  <i class="fa-brands fa-github"></i>
-              </a>
-            </div>
+        <h2>Accesibilidad</h2>
+        <div id="info-group">
+            <p>
+            Este sitio web ha sido creado con estándares de accesibilidad web. Si encuentras algún problema de accesibilidad al utilizar la plataforma, o si tienes sugerencias sobre cómo podemos mejorar la accesibilidad, <a href="/contacto?subject=access">contáctanos</a>. 
+            </p>
         </div>
-        <div id="ask-frame">
-            <a href="http://soporte.data.org.uy/es/customer/create-ticket/" class="btn btn-transparent" target="_blank">
-                <%= image_tag("support.png", alt:"Imagen cambiar") %>
-                ¿Problemas, dudas?
-            </a>
-        </div>
-        <a class="support-button" href='mailto:soporte@data.org.uy' >Escribí a Soporte</a>
+      </div>
+        
     </div>
-    <div class="module" class="group column center">
-      <div id="we-are-header" class="toggle-data" onclick="this.parentNode.classList.toggle('active');">
-        <h2>¿Quiénes somos?</h2>  
+  </div>
+  <div class="content">
+    <div class="row">
+    <h2>¿Quiénes somos?</h2>  
+      <div class="grid">
+        <div class="module">
+          <h3>Presenta:</h3>
+          <div class="logos-frame">
+            <a href="https://um.edu.uy/facultad-de-comunicacion" target="_blank">
+              <%= image_tag("um.png", alt:"Facultad de Comunicación de la Universidad de Montevideo", class:"um-logo") %>
+            </a>
+          </div>
+        </div>
+        <div class="module">
+          <h3>Impulsan:</h3>
+          <div class="logos-frame">
+            <a href="https://www.unicef.org/uruguay/" target="_blank">
+              <%= image_tag("unicef.png", alt:"UNICEF Uruguay") %>
+            </a>
+            <a href="https://www.instagram.com/fridaysforfutureuy/" target="_blank" class="fff-logo">
+              <%= image_tag("fff.png", alt:"Fridays for Future Uruguay") %>
+            </a>
+            <a href="https://www.instagram.com/abejauy/" target="_blank">
+              <%= image_tag("abeja.png", alt:"Movimiento Abeja") %>
+            </a>
+          </div>
+        </div>
+        <div class="module">
+          <h3>Colaboran:</h3>
+          <div class="logos-frame">
+            <a href="https://data.org.uy" target="_blank">
+              <%= image_tag("data.png", alt:"DATA Uruguay", class: "data-logo") %>
+            </a>
+          </div>
+        </div>
       </div>
-      <h3>Presenta:</h3>
-      <div class="logos-frame">
-        <a href="https://um.edu.uy/facultad-de-comunicacion" target="_blank">
-          <%= image_tag("um.png", alt:"Facultad de Comunicación de la Universidad de Montevideo", class:"um-logo") %>
-        </a>
-      </div>
-      
-      <h3>Impulsan:</h3>
-      <div class="logos-frame">
-        <a href="https://www.unicef.org/uruguay/" target="_blank">
-          <%= image_tag("unicef.png", alt:"UNICEF Uruguay") %>
-        </a>
-        <a href="https://uy.usembassy.gov/es/" target="_blank">
-          <%= image_tag("usemb.png", alt:"Emabajada de los Estados Unidos en Uruguay", class: "use-logo") %>
-        </a>
-      </div>
-      <div class="logos-frame">
-        <a href="https://www.instagram.com/fridaysforfutureuy/" target="_blank" class="fff-logo">
-          <%= image_tag("fff.png", alt:"Fridays for Future Uruguay") %>
-        </a>
-        <a href="https://www.instagram.com/abejauy/" target="_blank">
-          <%= image_tag("abeja.png", alt:"Movimiento Abeja") %>
-        </a>
-        <a href="https://www.instagram.com/ecocity_uy/" target="_blank">
-          <%= image_tag("ecocity.png", alt:"EcoCity") %>
-        </a>
-      </div>
-      <h3>Colaboran:</h3>
-      <div class="logos-frame">
-        <a href="https://data.org.uy" target="_blank">
-          <%= image_tag("data.png", alt:"DATA Uruguay", class: "data-logo") %>
-        </a>
-        <a href="https://inju.gub.uy" target="_blank">
-          <%= image_tag("inju.png", alt:"INJU") %>
-        </a>
-      </div>        
     </div>
   </div>
   <div class="carousel slider-container">
